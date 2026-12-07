@@ -1,8 +1,110 @@
 {
-  "generated_at": "2026-12-06T08:37:50+00:00",
+  "generated_at": "2026-12-07T09:34:09+00:00",
   "schema_version": "1.0",
-  "count": 529,
+  "count": 535,
   "items": [
+    {
+      "id": "sse:sbdrop:02252:2026-12-07",
+      "date": "2026-12-07",
+      "type": "rule",
+      "title": "Medbot-B (02252) removed from Southbound trading (Shanghai Connect)",
+      "url": "https://www.hkex.com.hk/Mutual-Market/Stock-Connect/Eligible-Stocks-and-ETFs?sc_lang=en",
+      "source": "SSE / HKEX",
+      "tags": [
+        "Southbound",
+        "Connect Eligibility"
+      ],
+      "entity": "Medbot-B",
+      "stock_code": "02252",
+      "summary": "Medbot-B (02252) removed from Southbound trading (Shanghai Connect)",
+      "ingested_at": "2026-12-07T09:34:09+00:00",
+      "confidence": 0.5
+    },
+    {
+      "id": "sse:sbdrop:02172:2026-12-07",
+      "date": "2026-12-07",
+      "type": "rule",
+      "title": "Microport Neuro (02172) removed from Southbound trading (Shanghai Connect)",
+      "url": "https://www.hkex.com.hk/Mutual-Market/Stock-Connect/Eligible-Stocks-and-ETFs?sc_lang=en",
+      "source": "SSE / HKEX",
+      "tags": [
+        "Southbound",
+        "Connect Eligibility"
+      ],
+      "entity": "Microport Neuro",
+      "stock_code": "02172",
+      "summary": "Microport Neuro (02172) removed from Southbound trading (Shanghai Connect)",
+      "ingested_at": "2026-12-07T09:34:09+00:00",
+      "confidence": 0.5
+    },
+    {
+      "id": "sse:sbdrop:00853:2026-12-07",
+      "date": "2026-12-07",
+      "type": "rule",
+      "title": "Microport (00853) removed from Southbound trading (Shanghai Connect)",
+      "url": "https://www.hkex.com.hk/Mutual-Market/Stock-Connect/Eligible-Stocks-and-ETFs?sc_lang=en",
+      "source": "SSE / HKEX",
+      "tags": [
+        "Southbound",
+        "Connect Eligibility"
+      ],
+      "entity": "Microport",
+      "stock_code": "00853",
+      "summary": "Microport (00853) removed from Southbound trading (Shanghai Connect)",
+      "ingested_at": "2026-12-07T09:34:09+00:00",
+      "confidence": 0.5
+    },
+    {
+      "id": "sse:sbadd:09856:2026-12-07",
+      "date": "2026-12-07",
+      "type": "rule",
+      "title": "Ligent (09856) added to Southbound trading (Shanghai Connect)",
+      "url": "https://www.hkex.com.hk/Mutual-Market/Stock-Connect/Eligible-Stocks-and-ETFs?sc_lang=en",
+      "source": "SSE / HKEX",
+      "tags": [
+        "Southbound",
+        "Connect Eligibility"
+      ],
+      "entity": "Ligent",
+      "stock_code": "09856",
+      "summary": "Ligent (09856) added to Southbound trading (Shanghai Connect)",
+      "ingested_at": "2026-12-07T09:34:09+00:00",
+      "confidence": 0.5
+    },
+    {
+      "id": "sse:sbadd:06802:2026-12-07",
+      "date": "2026-12-07",
+      "type": "rule",
+      "title": "Camsense (06802) added to Southbound trading (Shanghai Connect)",
+      "url": "https://www.hkex.com.hk/Mutual-Market/Stock-Connect/Eligible-Stocks-and-ETFs?sc_lang=en",
+      "source": "SSE / HKEX",
+      "tags": [
+        "Southbound",
+        "Connect Eligibility"
+      ],
+      "entity": "Camsense",
+      "stock_code": "06802",
+      "summary": "Camsense (06802) added to Southbound trading (Shanghai Connect)",
+      "ingested_at": "2026-12-07T09:34:09+00:00",
+      "confidence": 0.5
+    },
+    {
+      "id": "sse:sbadd:01440:2026-12-07",
+      "date": "2026-12-07",
+      "type": "rule",
+      "title": "Star Shine-New (01440) added to Southbound trading (Shanghai Connect)",
+      "url": "https://www.hkex.com.hk/Mutual-Market/Stock-Connect/Eligible-Stocks-and-ETFs?sc_lang=en",
+      "source": "SSE / HKEX",
+      "tags": [
+        "Southbound",
+        "Connect Eligibility"
+      ],
+      "entity": "Star Shine-New",
+      "stock_code": "01440",
+      "summary": "Star Shine-New (01440) added to Southbound trading (Shanghai Connect)",
+      "ingested_at": "2026-12-07T09:34:09+00:00",
+      "confidence": 0.5
+    },
     {
       "id": "hkexnews:108381",
       "date": "2026-11-27",
