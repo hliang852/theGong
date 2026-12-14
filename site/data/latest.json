@@ -1,8 +1,39 @@
 {
-  "generated_at": "2026-12-13T14:14:05+00:00",
+  "generated_at": "2026-12-14T15:22:29+00:00",
   "schema_version": "1.0",
   "count": 535,
   "items": [
+    {
+      "id": "hkexnews:108707",
+      "date": "2026-12-14",
+      "type": "a1",
+      "title": "Guangzhou Haote Energy Saving Technology Co., Ltd. — Application Proof (A1) posted",
+      "url": "https://www1.hkexnews.hk/app/sehk/2026/108707/documents/sehk26063003596.pdf",
+      "source": "HKEXnews",
+      "tags": [
+        "Technology"
+      ],
+      "entity": "Guangzhou Haote Energy Saving Technology Co., Ltd.",
+      "summary": "Guangzhou Haote Energy Saving Technology Co., Ltd. submitted an application proof to list on the Hong Kong Main Board.",
+      "ingested_at": "2026-12-14T15:22:27+00:00",
+      "confidence": 0.5
+    },
+    {
+      "id": "hkexnews:108410",
+      "date": "2026-12-14",
+      "type": "a1",
+      "title": "Binhui Biopharmaceutical Co., Ltd. - B — Application Proof (A1) posted",
+      "url": "https://www1.hkexnews.hk/app/sehk/2026/108410/documents/sehk26040203645.pdf",
+      "source": "HKEXnews",
+      "tags": [
+        "Chapter 18A",
+        "Biotech / Healthcare"
+      ],
+      "entity": "Binhui Biopharmaceutical Co., Ltd. - B",
+      "summary": "Binhui Biopharmaceutical Co., Ltd. - B submitted an application proof to list on the Hong Kong Main Board.",
+      "ingested_at": "2026-12-14T15:22:27+00:00",
+      "confidence": 0.5
+    },
     {
       "id": "hkexnews:108682",
       "date": "2026-12-13",
@@ -3837,21 +3868,6 @@
       "confidence": 0.5
     },
     {
-      "id": "hkexnews:108707",
-      "date": "2026-06-30",
-      "type": "a1",
-      "title": "Guangzhou Haote Energy Saving Technology Co., Ltd. — Application Proof (A1) posted",
-      "url": "https://www1.hkexnews.hk/app/sehk/2026/108707/documents/sehk26063003596.pdf",
-      "source": "HKEXnews",
-      "tags": [
-        "Technology"
-      ],
-      "entity": "Guangzhou Haote Energy Saving Technology Co., Ltd.",
-      "summary": "Guangzhou Haote Energy Saving Technology Co., Ltd. submitted an application proof to list on the Hong Kong Main Board.",
-      "ingested_at": "2026-08-04T00:36:25+00:00",
-      "confidence": 0.5
-    },
-    {
       "id": "hkexnews:108706",
       "date": "2026-06-30",
       "type": "a1",
@@ -6506,22 +6522,6 @@
       ],
       "entity": "PRM Technology Co., Ltd.",
       "summary": "PRM Technology Co., Ltd. submitted an application proof to list on the Hong Kong Main Board.",
-      "ingested_at": "2026-08-04T00:36:25+00:00",
-      "confidence": 0.5
-    },
-    {
-      "id": "hkexnews:108410",
-      "date": "2026-04-16",
-      "type": "a1",
-      "title": "Binhui Biopharmaceutical Co., Ltd. - B — Application Proof (A1) posted",
-      "url": "https://www1.hkexnews.hk/app/sehk/2026/108410/documents/sehk26040203645.pdf",
-      "source": "HKEXnews",
-      "tags": [
-        "Chapter 18A",
-        "Biotech / Healthcare"
-      ],
-      "entity": "Binhui Biopharmaceutical Co., Ltd. - B",
-      "summary": "Binhui Biopharmaceutical Co., Ltd. - B submitted an application proof to list on the Hong Kong Main Board.",
       "ingested_at": "2026-08-04T00:36:25+00:00",
       "confidence": 0.5
     },
