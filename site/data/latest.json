@@ -1,8 +1,23 @@
 {
-  "generated_at": "2026-12-18T06:20:01+00:00",
+  "generated_at": "2026-12-19T05:58:33+00:00",
   "schema_version": "1.0",
-  "count": 535,
+  "count": 536,
   "items": [
+    {
+      "id": "hkexnews:109067",
+      "date": "2026-12-18",
+      "type": "a1",
+      "title": "Zhejiang EV-Tech Co., Ltd. — Application Proof (A1) posted",
+      "url": "https://www1.hkexnews.hk/app/sehk/2026/109067/documents/sehk26121800823.pdf",
+      "source": "HKEXnews",
+      "tags": [
+        "Auto / Mobility"
+      ],
+      "entity": "Zhejiang EV-Tech Co., Ltd.",
+      "summary": "Zhejiang EV-Tech Co., Ltd. submitted an application proof to list on the Hong Kong Main Board.",
+      "ingested_at": "2026-12-19T05:58:32+00:00",
+      "confidence": 0.5
+    },
     {
       "id": "hkexnews:108707",
       "date": "2026-12-14",

@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-18T06:19:54+00:00",
+  "generated_at": "2026-12-19T05:58:30+00:00",
   "engine": "llm",
   "sources": {
     "HKEXnews": {
       "ok": true,
-      "fetched": 304
+      "fetched": 303
     },
     "SSE / HKEX": {
-      "ok": true,
-      "fetched": 0
+      "ok": false,
+      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     },
     "Curated": {
       "ok": true,
@@ -23,6 +23,6 @@
       "fetched": 0
     }
   },
-  "new_items": 0,
-  "total_items": 535
+  "new_items": 1,
+  "total_items": 536
 }
