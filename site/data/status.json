@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:58:30+00:00",
+  "generated_at": "2026-12-20T05:57:06+00:00",
   "engine": "llm",
   "sources": {
     "HKEXnews": {
@@ -7,8 +7,8 @@
       "fetched": 303
     },
     "SSE / HKEX": {
-      "ok": false,
-      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+      "ok": true,
+      "fetched": 0
     },
     "Curated": {
       "ok": true,
@@ -23,6 +23,6 @@
       "fetched": 0
     }
   },
-  "new_items": 1,
+  "new_items": 0,
   "total_items": 536
 }
