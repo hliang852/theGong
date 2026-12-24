@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23T06:56:33+00:00",
+  "generated_at": "2026-12-24T07:08:46+00:00",
   "engine": "llm",
   "sources": {
     "HKEXnews": {
       "ok": true,
-      "fetched": 300
+      "fetched": 299
     },
     "SSE / HKEX": {
       "ok": true,
