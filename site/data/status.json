@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:50:59+00:00",
+  "generated_at": "2026-12-29T07:56:15+00:00",
   "engine": "llm",
   "sources": {
     "HKEXnews": {
@@ -7,8 +7,8 @@
       "fetched": 295
     },
     "SSE / HKEX": {
-      "ok": false,
-      "error": "HTTPSConnectionPool(host='query.sse.com.cn', port=443): Max retries exceeded with url: /commonQuery.do?jsonCallBack=cb&sqlId=COMMON_SSE_JYFW_HGT_XXPL_BDZQQD_L&isPagination=true&pageHelp.pageSize=2000&"
+      "ok": true,
+      "fetched": 1
     },
     "Curated": {
       "ok": true,
@@ -23,6 +23,6 @@
       "fetched": 0
     }
   },
-  "new_items": 0,
-  "total_items": 536
+  "new_items": 1,
+  "total_items": 537
 }

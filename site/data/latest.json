@@ -1,8 +1,25 @@
 {
-  "generated_at": "2026-12-28T07:51:30+00:00",
+  "generated_at": "2026-12-29T07:56:22+00:00",
   "schema_version": "1.0",
-  "count": 536,
+  "count": 537,
   "items": [
+    {
+      "id": "sse:sbdrop:02963:2026-12-29",
+      "date": "2026-12-29",
+      "type": "rule",
+      "title": "Star Shine-Old (02963) removed from Southbound trading (Shanghai Connect)",
+      "url": "https://www.hkex.com.hk/Mutual-Market/Stock-Connect/Eligible-Stocks-and-ETFs?sc_lang=en",
+      "source": "SSE / HKEX",
+      "tags": [
+        "Southbound",
+        "Connect Eligibility"
+      ],
+      "entity": "Star Shine-Old",
+      "stock_code": "02963",
+      "summary": "Star Shine-Old (02963) removed from Southbound trading (Shanghai Connect)",
+      "ingested_at": "2026-12-29T07:56:22+00:00",
+      "confidence": 0.5
+    },
     {
       "id": "hkexnews:109067",
       "date": "2026-12-18",
